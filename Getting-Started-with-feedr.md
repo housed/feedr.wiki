@@ -1,4 +1,7 @@
-You need to setup a [Twitter App](https://apps.twitter.com/) with your desired Twitter account. You must enable **Read and Write** permissions. Then generate your **Consumer and Access keys**, and add them to their respective variables in [**src/main.py**](https://github.com/housed/feedr/blob/master/src/main.py#L21-L24). 
+## Setup a Twitter App
+Navigate to https://apps.twitter.com/ and create a new Twitter App. Configure the app in the following ways:
+1. Enable **Read and Write** permissions. 
+2. Generate your **Consumer and Access keys**, and add them to their respective variables in [**src/main.py**](https://github.com/housed/feedr/blob/master/src/main.py#L21-L24). 
 
 Next, you can specify your feeds by editing the **main.py** file. At the top of said file, there's a list structure called **FEEDS** that will store all of your RSS feeds. Add your feed while following the format [in the example](https://github.com/housed/feedr/blob/master/src/main.py#L11-L12).
 
